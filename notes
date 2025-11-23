@@ -1,0 +1,20 @@
+PROJECT_STRUCTURE
+
+        backend :
+                |-----> models/ 
+                |-----> routes/
+                |----->.env 
+                |----->package.json 
+                |----->server.js 
+        frontend :
+                |------>src/
+                |        |------->components/
+                |        |------->App.jsx/ 
+                |------->package.json 
+                |------->vite.config.js
+
+Backend installation 
+
+                    cd backend
+                    npm install
+

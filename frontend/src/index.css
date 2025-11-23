@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities; 
+
+.history-sidebar-transition{
+    transition : transform 0.3s ease-in0out;
+}
